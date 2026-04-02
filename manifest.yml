@@ -1,0 +1,17 @@
+id: python
+version: 1.0.0
+
+distro: ubuntu
+
+execute:
+  - apt update
+  - apt install -y python3 python3-pip
+  - python3 --version
+  - pip3 --version
+
+entrypoint: /bin/bash
+
+workdir: /root
+
+env:
+  PYTHONUNBUFFERED: "1"
